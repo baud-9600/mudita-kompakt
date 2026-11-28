@@ -27,4 +27,4 @@ The APK files are sideloaded onto the phone; no app store account is needed. Eac
 
 ## Mirrors
 
-Every repository is also mirrored at [mk.gothub.org](https://mk.gothub.org/), hosted with [Game of Trees](https://gameoftrees.org). The mirrors use Git's SHA-256 object format, so commit IDs differ from the GitHub originals.
+Every repository is also mirrored at [mk.gothub.org](https://mk.gothub.org/), hosted with [Game of Trees](https://gameoftrees.org). The mirrors use the same Git object format as GitHub (SHA-1 today), so a commit keeps its ID across both.
